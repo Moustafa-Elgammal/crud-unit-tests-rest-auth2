@@ -22,5 +22,17 @@
     },
     "dependencies": {
         "latest-version": "^6.0.0"
+    },
+    "overrides": {
+        "cssnano": "9.8.0",
+        "html-loader": "^5.1.0",
+        "parse5": "^8.1.1",
+        "uuid": "^11.1.1",
+        "webpack": "5.106.2",
+        "webpack-cli": "^5.1.4",
+        "webpack-dev-middleware": "^7.4.6",
+        "webpack-dev-server": "^5.2.7",
+        "webpackbar": "^7.0.0",
+        "websocket-driver": "^0.8.3"
     }
 }
